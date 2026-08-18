@@ -1,0 +1,40 @@
+const credentials = [
+  {
+    id: "SACV-2026-000123",
+    studentName: "Rahul Kumar",
+    studentId: "KL202600123",
+    university: "KL University",
+    degree: "B.Tech Computer Science and Engineering",
+    department: "Computer Science and Engineering",
+    graduationYear: "2026",
+    issueDate: "10 August 2026",
+    cgpa: "8.7",
+    status: "VALID",
+  },
+  {
+    id: "SACV-2026-000124",
+    studentName: "Priya Reddy",
+    studentId: "KL202600124",
+    university: "KL University",
+    degree: "B.Tech Information Technology",
+    department: "Information Technology",
+    graduationYear: "2026",
+    issueDate: "10 August 2026",
+    cgpa: "9.1",
+    status: "VALID",
+  },
+  {
+    id: "SACV-2025-000089",
+    studentName: "Arjun Sharma",
+    studentId: "KL202500089",
+    university: "KL University",
+    degree: "B.Tech Electronics and Communication Engineering",
+    department: "Electronics and Communication Engineering",
+    graduationYear: "2025",
+    issueDate: "15 July 2025",
+    cgpa: "8.2",
+    status: "REVOKED",
+  },
+];
+
+export default credentials;
